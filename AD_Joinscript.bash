@@ -28,6 +28,7 @@ trap report_error ERR
 
 echo "===================================="
 echo " Ubuntu Active Directory Domain Join"
+echo " VERGEET NIET DOMAIN IS MET HOOFDLETTERS"
 echo "===================================="
 
 # Controleren of het script als root draait
