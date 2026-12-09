@@ -7,6 +7,10 @@ set -Eeuo pipefail
 # Combineert Active Directory Domain Join en Wazuh Agent setup.
 # ============================================================
 
+echo Starting sript
+apt-get update
+apt-get upgrade -y
+
 # Vaste omgeving
 readonly DOMAIN="secure.localnet"
 readonly REALM="${DOMAIN^^}"
